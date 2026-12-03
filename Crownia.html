@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crownia</title>
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+body {
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+    url('WZbg14.jpeg');
+    background-repeat: no-repeat;
+    background-position: center 0px;
+    background-size: cover;
+    background-attachment: scroll;
+}
+
+
+    #myBtn {
+      background-color: #f7f305;
+      color: #000000;
+      text-decoration: none;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<button class="menu-button" id="menuButton"
+        aria-label="Open menu"
+        aria-expanded="false">
+    ☰
+</button>
+
+<nav id="sideMenu">
+    <button class="close-menu" id="closeMenu"
+            aria-label="Close menu">
+        &times;
+    </button>
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+<div class="menu-item">
+    <a href="sites.html">Site Examples</a>
+
+        <div class="submenu">
+            <a href="Diodia 1.html">Diodia 1</a>
+            <a href="Diodia 2.html">Diodia 2</a>
+            <a href="Crownia.html">Crownia</a>
+            <a href="Globosa.html">Globosa</a>
+            <a href="Quinghai.html">Quinghai</a>
+        </div>
+</div>
+    
+    <a href="security.html">Security</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+</header>
+
+<main>
+    <h2><strong>Crownia</strong></h2>
+
+    <p>  A  </p>
+   
+    <p>  B  </p>
+   
+    <p>  C  </p>
+   
+    <p>  D  </p>
+
+</main>
+
+<a href="#"  id="myBtn" class="back-to-top">^^^&nbsp; Back to Top &nbsp;^^^</a>
+
+<footer>
+   
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="disclaimer.html">Disclaimer</a>
+    <a href="terms.html">T&C's</a>
+    <a href="cookies.html">Cookie Policy</a>
+
+<div><span>&copy; 2027 web<span class="circled-letter">Z</span>illa</span></div>
+</footer>
+
+<script>
+const menu = document.getElementById('sideMenu');
+const menuButton = document.getElementById('menuButton');
+const closeButton = document.getElementById('closeMenu');
+
+function openMenu() {
+    menu.classList.add('open');
+    menuButton.setAttribute('aria-expanded', 'true');
+}
+
+function closeMenu() {
+    menu.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+}
+
+menuButton.addEventListener('click', openMenu);
+closeButton.addEventListener('click', closeMenu);
+
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeMenu();
+    }
+});
+</script>
+
+</body>
+</html>

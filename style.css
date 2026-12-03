@@ -143,7 +143,7 @@ footer {
 }
 
 footer a {
-    color: #000000 !important;
+    color: #f7f305 !important;
     text-decoration: none !important;
     display: inline-block !important;
     margin: 0 15px !important;
@@ -159,7 +159,7 @@ footer a:hover {
     }
 
     footer a {
-        color: #000000 !important;
+        color: #f7f305 !important;
         display: inline-block !important;
         margin: 0 15px !important;
     }
