@@ -143,14 +143,14 @@ footer {
 }
 
 footer a {
-    color: #f7f305 !important;
+    color: #2295ca !important;
     text-decoration: none !important;
     display: inline-block !important;
     margin: 0 15px !important;
 }
 
 footer a:hover {
-    color: #35c8f5 !important;
+    color: #b7e9f8 !important;
     text-decoration: underline !important;
 }
 @media (min-width: 769px) {
@@ -159,7 +159,7 @@ footer a:hover {
     }
 
     footer a {
-        color: #f7f305 !important;
+        color: #2295ca !important;
         display: inline-block !important;
         margin: 0 15px !important;
     }
